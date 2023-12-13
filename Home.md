@@ -12,8 +12,7 @@ Laboratory | 12:00 - 01:30 PM
 Group 6
 
 ***
-
-![Swift Logo Image](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.bleepingcomputer.com%2Fnews%2Fapple%2Fapples-swift-becomes-top-10-programming-language-for-the-first-time%2F&psig=AOvVaw1nbISEi9oHc5M66eU8z3CM&ust=1702560704909000&source=images&cd=vfe&ved=0CBIQjRxqFwoTCOingYLDjIMDFQAAAAAdAAAAABAg)
+![8221_wide_250x141_2x](https://github.com/JoefreyToriano/IT-311-9473-G6-SWIFT-FINALS-HISTORY/assets/113817799/9b52cbbc-68bc-4501-b57e-b2458f62e021)
 
 # Welcome to Swift!
 ## Introduction to Swift
